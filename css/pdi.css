@@ -1839,6 +1839,40 @@ html:not(.pdi-js) .pdi-radar-card {
     font-size: 0.85rem;
 }
 
+.pdi-cefr-reference {
+    margin-top: 0.8rem;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--p-line);
+}
+
+.pdi-cefr-reference p {
+    margin: 0.55rem 0;
+}
+
+.pdi-cefr-reference p strong {
+    color: var(--p-ink);
+}
+
+.pdi-cefr-table {
+    width: 100%;
+    margin: 0.45rem 0 0.65rem;
+    border-collapse: collapse;
+    color: var(--p-muted);
+    font-size: 0.8rem;
+    text-align: left;
+}
+
+.pdi-cefr-table th,
+.pdi-cefr-table td {
+    padding: 0.35rem 0.5rem;
+    border-bottom: 1px solid var(--p-line);
+}
+
+.pdi-cefr-table th {
+    color: var(--p-ink);
+    font-weight: 700;
+}
+
 /* ---------- Metas ---------- */
 .pdi-goals {
     display: grid;
@@ -1996,6 +2030,85 @@ html:not(.pdi-js) .pdi-radar-card {
 
 .pdi-flow-main strong {
     color: var(--p-teal);
+}
+
+.pdi-goal-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.75rem;
+    margin: -0.5rem 0 1.2rem;
+    color: var(--p-muted);
+    font-size: 0.82rem;
+}
+
+.pdi-goal-status {
+    padding: 0.25rem 0.55rem;
+    border-radius: 999px;
+    background: var(--p-teal-soft);
+    color: var(--p-teal);
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.pdi-goal-details {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 1.4rem;
+}
+
+.pdi-goal-details h4 {
+    margin: 0 0 0.65rem;
+    color: var(--p-ink);
+    font-family: var(--p-heading);
+    font-size: 1rem;
+}
+
+.pdi-smart-list {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0;
+}
+
+.pdi-smart-list div {
+    display: grid;
+    grid-template-columns: minmax(8.5rem, 0.38fr) 1fr;
+    gap: 0.75rem;
+    padding: 0.65rem 0;
+    border-top: 1px solid var(--p-line);
+}
+
+.pdi-smart-list dt {
+    color: var(--p-teal);
+    font-size: 0.84rem;
+    font-weight: 800;
+}
+
+.pdi-smart-list dd,
+.pdi-goal-details li,
+.pdi-goal-note {
+    color: var(--p-muted);
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+.pdi-smart-list dd {
+    margin: 0;
+}
+
+.pdi-goal-details ul {
+    display: grid;
+    gap: 0.4rem;
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.pdi-goal-note {
+    margin: 0;
+}
+
+.pdi-goal-note strong {
+    color: var(--p-ink);
 }
 
 html:not(.pdi-js) .pdi-goal-list {
